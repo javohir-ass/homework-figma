@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+li {
+    list-style-type: none;
+}
+
+.container {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.nav__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 41px 140px 29px 138px;
+}
+
+.nav__ul {
+    display: flex;
+    gap: 48px
+}
+
+.nav__title {
+    color: #00D3FD;
+}
+
+.hero {
+    background-image: url(./top-view-delicious-pasta-table\ 1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.hero__title {
+    padding-top: 293px;
+    padding-left: 144px;
+    padding-bottom: 18px;
+}
+
+.hero__desc {
+    padding-left: 144px;
+    padding-bottom: 14px;
+}
+
+.hero__btn {
+    padding: 12px 32px;
+    margin-left: 144px;
+    margin-bottom: 115px;
+    border-radius: 33px;
+    background-color: #00D3FD;
+}
+
+.title {
+    padding-top: 24px;
+    padding-left: 147px;
+    padding-bottom: 32px;
+}
+
+.card {
+    border-radius: 12px;
+    margin-left: 145px;
+}
+
+.img {
+    padding-top: 24px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.info {
+    display: flex;
+    padding-left: 29px;
+    padding-right: 30px;
+    justify-content: space-between;
+    padding-top: 19px;
+    padding-bottom: 6px;
+}
+
+.inf {
+    color: #2F2105;
+    font-size: 24px;
+    font-style: SemiBold;
+}
+
+.price {
+    color: #2F2105;
+    font-size: 24px;
+    font-style: Bold;
+}
+
+.btn {
+    padding: 10px 141px;
+    background-color: #00D3FD;
+    border-radius: 64px;
+    margin-left: 24px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;  
+    gap: 40px;
+}
